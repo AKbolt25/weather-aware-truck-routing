@@ -1,0 +1,6 @@
+Django>=5.2,<6.2
+djangorestframework>=3.16
+requests>=2.32
+tzdata
+whitenoise>=6.7
+gunicorn>=22; sys_platform != "win32"
